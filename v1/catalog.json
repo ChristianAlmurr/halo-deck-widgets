@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 1,
-  "generated": 1796495431,
-  "expires": 1804271431,
+  "sequence": 2,
+  "generated": 1796496322,
+  "expires": 1804272322,
   "plugins": [
     {
       "id": "plugin.halodeck.adguard-home",

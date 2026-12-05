@@ -1,1 +1,1 @@
-UNSIGNED: run scripts/release.sh --resign on the Mac that holds the signing key.
+n/fYFcFyFLDuiW8JwI1uEZEize+/5Hj85I0fFDeERMqpljZru/fnG2p74vteMyxGHhCrOW88P+iHtNaNydOWDg==
