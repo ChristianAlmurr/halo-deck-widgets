@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChapterCue</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cue.css">
+<script defer src="model.js"></script>
+<script defer src="cue.js"></script>
+<script defer src="view.js"></script>
+</head>
+<body class="dl-surface">
+<main class="abs" id="main" data-look="player" data-mode="dark">
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- The transport for what plays on this Mac: built from this template for the stage and the sheet. -->
+  <template id="transportTpl">
+    <div class="transport">
+      <div class="deck">
+        <button class="btn icon ctl chap" type="button" data-op="prev" aria-label="Previous chapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14"/><path class="solid" d="M18 5.5v13L9 12z"/></svg></button>
+        <button class="btn icon ctl" type="button" data-op="back" aria-label="Back 15 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4.5 3.5v4h4"/></svg><span class="ctl-n">15</span></button>
+        <button class="btn icon ctl toggle" type="button" data-op="toggle" aria-label="Play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M8 5.2v13.6L19 12z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+        <button class="btn icon ctl" type="button" data-op="ahead" aria-label="Ahead 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5"/><path d="M19.5 3.5v4h-4"/></svg><span class="ctl-n">30</span></button>
+        <button class="btn icon ctl chap" type="button" data-op="next" aria-label="Next chapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14"/><path class="solid" d="M6 5.5v13L15 12z"/></svg></button>
+      </div>
+      <div class="extras">
+        <button class="chip" type="button" data-op="rate" aria-label="Playback speed"><span class="rate-label">1.0×</span></button>
+        <button class="chip" type="button" data-op="sleep" aria-label="Sleep timer"><span class="sleep-label">Sleep</span></button>
+        <button class="chip" type="button" data-op="chapters">Chapters</button>
+        <button class="chip" type="button" data-op="bookmark">Bookmark</button>
+        <button class="chip" type="button" data-op="stop">Stop</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="renameIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></template>
+  <template id="deleteIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></svg></template>
+  <template id="findIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg></template>
+
+
+  <!-- ChapterCue: the wide app. A rail of screens, the screen, and a dock for what plays. -->
+  <template id="cueIcons">
+    <svg data-i="play" viewBox="0 0 24 24"><path class="solid" d="M8 5.2v13.6L19 12z"/></svg>
+    <svg data-i="pause" viewBox="0 0 24 24"><path class="solid" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg>
+    <svg data-i="back" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4.5 3.5v4h4"/></svg>
+    <svg data-i="ahead" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5"/><path d="M19.5 3.5v4h-4"/></svg>
+    <svg data-i="prev" viewBox="0 0 24 24"><path d="M6 5v14"/><path class="solid" d="M18 5.5v13L9 12z"/></svg>
+    <svg data-i="next" viewBox="0 0 24 24"><path d="M18 5v14"/><path class="solid" d="M6 5.5v13L15 12z"/></svg>
+    <svg data-i="now" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path class="solid" d="M10 8.5v7l6-3.5z"/></svg>
+    <svg data-i="library" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15.5 4.5l4 15"/></svg>
+    <svg data-i="series" viewBox="0 0 24 24"><rect x="4" y="8" width="12" height="12" rx="2"/><path d="M8 4h10a2 2 0 0 1 2 2v10"/></svg>
+    <svg data-i="authors" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
+    <svg data-i="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg>
+    <svg data-i="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+    <svg data-i="more" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    <svg data-i="moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z"/></svg>
+    <svg data-i="mark" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>
+    <svg data-i="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>
+    <svg data-i="stop" viewBox="0 0 24 24"><rect class="solid" x="7" y="7" width="10" height="10" rx="1.5"/></svg>
+    <svg data-i="device" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+    <svg data-i="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+  </template>
+  <div class="cue" id="cue" hidden>
+    <nav class="cue-rail" id="cueRail" aria-label="ChapterCue">
+      <img class="cue-logo" src="mark.svg" alt="">
+      <button class="cue-rb" type="button" data-root="now"><span class="cue-i" data-icon="now"></span><span>Now Playing</span></button>
+      <button class="cue-rb" type="button" data-root="library"><span class="cue-i" data-icon="library"></span><span>Library</span></button>
+      <button class="cue-rb" type="button" data-root="series"><span class="cue-i" data-icon="series"></span><span>Series</span></button>
+      <button class="cue-rb" type="button" data-root="authors"><span class="cue-i" data-icon="authors"></span><span>Authors</span></button>
+      <button class="cue-rb" type="button" data-root="search" id="cueSearchRail"><span class="cue-i" data-icon="search"></span><span>Search</span></button>
+      <div class="cue-foot" id="cueFoot" hidden>
+        <svg class="cue-ring" viewBox="0 0 60 60" aria-hidden="true"><circle class="track" cx="30" cy="30" r="25"/><circle class="arc" id="cueArc" cx="30" cy="30" r="25"/></svg>
+        <b class="cue-today" id="cueToday"></b>
+        <span id="cueGoal"></span>
+        <span id="cueStreak"></span>
+      </div>
+    </nav>
+    <section class="cue-main" id="cueMain">
+      <div class="cue-status" id="cueStatus" role="status" hidden><span class="dot" aria-hidden="true"></span><span id="cueStatusText"></span><button class="cue-chip" type="button" data-retry>Retry</button></div>
+      <div class="cue-screen" id="cueNow" data-screen="now" hidden></div>
+      <div class="cue-screen" id="cueLibrary" data-screen="library" hidden></div>
+      <div class="cue-screen" id="cueGrid" data-screen="grid" hidden></div>
+      <div class="cue-screen" id="cueBook" data-screen="book" hidden></div>
+    </section>
+    <aside class="cue-dock" id="cueDock" hidden></aside>
+  </div>
+
+  <header class="top">
+    <div class="brand"><img class="mark" src="mark.svg" alt=""><span class="name">audiobookshelf</span></div>
+    <p class="server" id="server"></p>
+    <button class="chip switch" id="switch" type="button"><svg class="i-shelf" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M10 4v16M15.5 4.5l4 15"/></svg><svg class="i-np" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="solid" d="M10 8.5v7l6-3.5z"/></svg><span id="switchText">Library</span></button>
+    <div class="chips" id="chips" role="group" aria-label="Show"></div>
+    <dl class="totals" id="totals" aria-label="Library totals"></dl>
+    <div class="status" id="status" data-kind="loading" role="status">
+      <span class="dot" aria-hidden="true"></span><span class="status-text" id="statusText">Connecting</span><span class="status-short" id="statusShort"></span>
+      <button class="btn small retry" id="statusRetry" type="button" data-retry hidden>Retry</button>
+    </div>
+  </header>
+
+  <div class="notice" id="notice" role="alert" hidden>
+    <p id="noticeText"></p>
+    <button class="btn primary" type="button" data-retry>Retry</button>
+  </div>
+
+  <!-- Now Playing: the book being heard, large, in its cover's colour. -->
+  <div class="stage player-stage" id="playerStage" hidden>
+    <section class="np" id="np" aria-labelledby="npTitle">
+      <div class="cover np-cover" id="npCover"><span class="ph"><span class="ph-title"></span><span class="ph-author"></span></span><img alt=""></div>
+      <div class="np-copy">
+        <p class="pill" id="npPill"><span class="live-dot" aria-hidden="true"></span><span id="npPillText"></span></p>
+        <h2 class="np-title" id="npTitle"></h2>
+        <p class="np-episode" id="npEpisode"></p>
+        <p class="np-author" id="npAuthor"></p>
+        <div class="np-chapter" id="npChapter">
+          <button class="np-chapter-line" type="button" id="npChapterLine" data-op="chapters" disabled><span class="np-chapter-n" id="npChapterN"></span><span class="np-chapter-title" id="npChapterTitle"></span><svg class="np-chapter-more" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <div class="bar thick" id="npChapterBar"><span class="fill"></span></div>
+          <p class="times"><span id="npChapterElapsed"></span><span id="npChapterLeft"></span></p>
+        </div>
+        <div class="np-book" id="npBook">
+          <div class="bar" id="npBookBar"><span class="fill"></span></div>
+          <p class="times"><span id="npBookElapsed"></span><span class="left-pill" id="npBookLeft"></span></p>
+        </div>
+        <p class="np-device" id="npDevice"></p>
+        <div class="np-transport" id="npTransport" hidden></div>
+        <div class="np-actions" id="npActions" hidden><button class="btn primary play-btn" type="button" id="npPlay" data-play="np"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M8 5.2v13.6L19 12z"/></svg><span id="npPlayText">Resume</span></button></div>
+        <p class="play-note" id="npNote" role="status" hidden></p>
+        <div class="listeners" id="listeners" role="group" aria-label="Listeners" hidden></div>
+      </div>
+    </section>
+    <aside class="side" id="side">
+      <section class="upnext" id="upnext" aria-labelledby="upnextTitle">
+        <h3 class="label" id="upnextTitle">Continue listening</h3>
+        <div class="upnext-list" id="upnextList"></div>
+      </section>
+      <section class="week-box" id="weekBox" aria-labelledby="weekTitle" hidden>
+        <h3 class="label" id="weekTitle">This week <span class="label-value" id="weekToday"></span></h3>
+        <div class="week" id="week"></div>
+        <p class="streak" id="streak" hidden></p>
+      </section>
+    </aside>
+    <div class="dl-empty center" id="playerEmpty" hidden>
+      <p>Nothing playing and nothing started yet. Start a book in Audiobookshelf and it shows here.</p>
+      <button class="btn primary" type="button" data-settings>Choose libraries</button>
+    </div>
+    <p class="dl-loading center" id="playerLoading" role="status">Loading…</p>
+  </div>
+
+  <!-- Library: covers to browse, a mini player, and a sheet for the one you pick. -->
+  <div class="stage library-stage" id="libraryStage" hidden>
+    <section class="browse" id="browse" aria-label="Library">
+      <div class="carousel" id="carousel" tabindex="0"></div>
+      <p class="browse-more" id="browseMore" role="status" hidden></p>
+      <p class="dl-loading center" id="browseLoading" role="status">Loading your library…</p>
+      <div class="dl-empty center" id="browseEmpty" hidden>
+        <p id="browseEmptyText">Nothing here yet.</p>
+        <button class="btn primary" type="button" id="browseEmptyAction" data-settings>Choose libraries</button>
+      </div>
+      <div class="dl-error center" id="browseFailed" role="alert" hidden>
+        <p id="browseFailedText"></p>
+        <div class="actions"><button class="btn primary" type="button" data-retry>Retry</button><button class="btn" type="button" data-fix hidden>Check connection</button></div>
+      </div>
+    </section>
+    <div class="mini" id="mini" hidden>
+      <span class="bar hairline" id="miniBar"><span class="fill"></span></span>
+      <button class="mini-open" id="miniOpen" type="button">
+        <span class="cover mini-cover" id="miniCover"><span class="ph"><span class="ph-title"></span><span class="ph-author"></span></span><img alt=""></span>
+        <span class="mini-copy"><span class="mini-title" id="miniTitle"></span><span class="mini-sub" id="miniSub"></span></span>
+        <span class="mini-left" id="miniLeft"></span>
+        <span class="mini-who" id="miniWho"></span>
+      </button>
+      <button class="btn icon ctl toggle mini-toggle" type="button" id="miniToggle" data-op="toggle" aria-label="Pause" hidden><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M8 5.2v13.6L19 12z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    </div>
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+        <div class="cover sheet-cover" id="sheetCover"><span class="ph"><span class="ph-title"></span><span class="ph-author"></span></span><img alt=""></div>
+        <div class="sheet-copy">
+          <p class="label" id="sheetKicker"></p>
+          <h2 class="sheet-title" id="sheetTitle"></h2>
+          <p class="sheet-episode" id="sheetEpisode"></p>
+          <p class="sheet-author" id="sheetAuthor"></p>
+          <dl class="facts" id="sheetFacts"></dl>
+          <div class="more-chips" id="sheetMore" role="group" aria-label="More like this" hidden></div>
+          <div class="sheet-progress" id="sheetProgress">
+            <div class="bar thick" id="sheetBar"><span class="fill"></span></div>
+            <p class="times"><span id="sheetElapsed"></span><span id="sheetLeft"></span></p>
+          </div>
+          <p class="play-note" id="sheetNote" role="status" hidden></p>
+          <div class="sheet-transport" id="sheetTransport" hidden></div>
+          <div class="sheet-actions" id="sheetActions" hidden>
+            <button class="btn primary play-btn" type="button" id="sheetPlay" data-play="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M8 5.2v13.6L19 12z"/></svg><span id="sheetPlayText">Play</span></button>
+            <button class="btn" type="button" id="sheetFinish">Mark finished</button>
+          </div>
+        </div>
+        <button class="btn icon close" type="button" id="sheetClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- The playing book's chapters: tap one to go there. -->
+  <div class="sheet chapters" id="chapters" hidden>
+    <div class="sheet-card chapters-card" role="dialog" aria-modal="true" aria-labelledby="chaptersTitle">
+      <h2 class="chapters-title" id="chaptersTitle">Contents</h2>
+      <div class="contents-tabs" id="contentsTabs" role="tablist" aria-labelledby="chaptersTitle">
+        <button class="chip" type="button" role="tab" data-tab="chapters">Chapters</button>
+        <button class="chip" type="button" role="tab" data-tab="bookmarks">Bookmarks</button>
+        <button class="chip" type="button" role="tab" data-tab="history">History</button>
+      </div>
+      <div class="chapter-list" id="chapterList" role="tabpanel"></div>
+      <p class="contents-empty" id="contentsEmpty" hidden></p>
+      <button class="btn icon close" type="button" id="chaptersClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+
+  <p class="dl-loading whole" id="loading" role="status">Connecting to Audiobookshelf…</p>
+  <div class="dl-empty whole" id="unconnected" hidden>
+    <p>Choose an Audiobookshelf server for this widget.</p>
+    <button class="btn primary" type="button" data-settings>Choose a server</button>
+  </div>
+  <div class="dl-error whole" id="unavailable" role="alert" hidden>
+    <p id="unavailableText"></p>
+    <div class="actions"><button class="btn primary" type="button" data-retry>Retry</button><button class="btn" type="button" data-fix hidden>Check connection</button></div>
+  </div>
+  <div class="dl-error whole" id="stopped" role="alert" hidden>
+    <p id="stoppedText"></p>
+    <button class="btn primary" type="button" data-retry>Retry</button>
+  </div>
+</main>
+</body>
+</html>

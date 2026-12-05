@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.victory-lane",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "victory-lane-v1.0.0",
+    "asset": "victory-lane-1.0.0.zip"
+  },
+  "sha256": "d9a92277920a2bd67897388565a61e797ed8cb2bd28c0174636cacfb5f71279c"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.synology",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "synology-v1.0.0",
+    "asset": "synology-1.0.0.zip"
+  },
+  "sha256": "951e135a6bbb5e2dd491addd73446a18db21b24506ffa29c53518f8a9b000066"
+}

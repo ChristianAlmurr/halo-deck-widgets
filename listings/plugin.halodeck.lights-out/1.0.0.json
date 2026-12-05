@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.lights-out",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "lights-out-v1.0.0",
+    "asset": "lights-out-1.0.0.zip"
+  },
+  "sha256": "a48139f51028cc5ad5fd9a5955c1c5fe01865d06d0d87901d9a20e84554ca029"
+}

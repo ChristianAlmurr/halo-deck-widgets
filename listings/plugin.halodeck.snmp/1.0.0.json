@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.snmp",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "snmp-v1.0.0",
+    "asset": "snmp-1.0.0.zip"
+  },
+  "sha256": "a5dff2935f5b1ac4564330d4e487fc7c53b8f90f70c39a1c65ad5bd70a783af6"
+}

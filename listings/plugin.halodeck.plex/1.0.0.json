@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.plex",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "plex-v1.0.0",
+    "asset": "plex-1.0.0.zip"
+  },
+  "sha256": "d8803be05de0e1511096b9c4bb77206d69d985ed24d3d9fc29f2d8a36f154f1a"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.sideout",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "sideout-v1.0.0",
+    "asset": "sideout-1.0.0.zip"
+  },
+  "sha256": "980ec2d3f79b159dbff8f0d3ffe695e7feeef50deaabb786f6d5aa3a7c138033"
+}

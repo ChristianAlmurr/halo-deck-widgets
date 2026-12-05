@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.siren",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "siren-v1.0.0",
+    "asset": "siren-1.0.0.zip"
+  },
+  "sha256": "0b9d78d1e74d8829f9b3daf5519a841960cef49041397ce1e2b96350f5a99fcb"
+}

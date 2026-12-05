@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.crease",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "crease-v1.0.0",
+    "asset": "crease-1.0.0.zip"
+  },
+  "sha256": "b346c0ec37983c06a5783ea2fd66cc7dfd397141a4ecf466a7ec801662aa54fa"
+}

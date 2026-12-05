@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.adguard-home",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "adguard-home-v1.0.0",
+    "asset": "adguard-home-1.0.0.zip"
+  },
+  "sha256": "385a9b391228ee0be39b0fe960481dd4bcb51e42390e42c91fdda25a59f6ec49"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.cloudflare",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "cloudflare-v1.0.0",
+    "asset": "cloudflare-1.0.0.zip"
+  },
+  "sha256": "500502b8f72d8b901e3962f50488fd3c536a936ac2e75f7e76a7aa68f74e1032"
+}

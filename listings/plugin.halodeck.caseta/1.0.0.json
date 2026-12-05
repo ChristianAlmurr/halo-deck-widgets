@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.caseta",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "caseta-v1.0.0",
+    "asset": "caseta-1.0.0.zip"
+  },
+  "sha256": "ee7510c442c0ce99adc96340c934c7c02869248a68e62da384731f1c4f6e2d11"
+}

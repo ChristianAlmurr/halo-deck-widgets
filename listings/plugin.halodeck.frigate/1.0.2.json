@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.frigate",
+  "version": "1.0.2",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "frigate-v1.0.2",
+    "asset": "frigate-1.0.2.zip"
+  },
+  "sha256": "9ee391bc3bde1f7345acb27ea05712834999e2cf3ec5bf41bbf5954a42d2edcf"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.speedtest-tracker",
+  "version": "1.1.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "speedtest-tracker-v1.1.0",
+    "asset": "speedtest-tracker-1.1.0.zip"
+  },
+  "sha256": "ad5e99efec96d827f0340f6ad97bedf0958c4ebe70833bf50abc266adf64d285"
+}

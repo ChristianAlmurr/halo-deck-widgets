@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.pihole",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "pihole-v1.0.0",
+    "asset": "pihole-1.0.0.zip"
+  },
+  "sha256": "d537827be8b79c415bb6c03a41283c6de94b70c89b0ff1bebb064e0d2766b94d"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.jira",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "jira-v1.0.0",
+    "asset": "jira-1.0.0.zip"
+  },
+  "sha256": "0ca40f5620b96a61ffcc33889ee4019444ec1db6430fabb145e2d7f427c587c6"
+}

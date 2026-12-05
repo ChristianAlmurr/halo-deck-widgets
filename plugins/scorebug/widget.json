@@ -1,0 +1,192 @@
+{
+  "apiVersion": 2,
+  "id": "plugin.halodeck.scorebug",
+  "title": "Scorebug",
+  "description": "Live NFL, NBA, WNBA, NHL, MLB and college scores: a broadcast-style ticker, the closest games, and game detail with highlights.",
+  "version": "1.3.1",
+  "category": "Sports",
+  "icon": "icon.svg",
+  "license": "MIT",
+  "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/scorebug",
+  "minAppVersion": "0.13.0",
+  "view": {
+    "entry": "view/index.html",
+    "viewport": "native",
+    "theme": true
+  },
+  "permissions": [
+    "images",
+    "media",
+    "settings",
+    "settings.choices",
+    "ui"
+  ],
+  "settings": [
+    {
+      "id": "leagues",
+      "label": "Leagues",
+      "type": "multi",
+      "options": [
+        {
+          "value": "nfl",
+          "label": "NFL"
+        },
+        {
+          "value": "nba",
+          "label": "NBA"
+        },
+        {
+          "value": "wnba",
+          "label": "WNBA"
+        },
+        {
+          "value": "nhl",
+          "label": "NHL"
+        },
+        {
+          "value": "mlb",
+          "label": "MLB"
+        },
+        {
+          "value": "cfb",
+          "label": "College football (FBS)"
+        },
+        {
+          "value": "cbb",
+          "label": "Men’s college basketball (D-I)"
+        },
+        {
+          "value": "wcbb",
+          "label": "Women’s college basketball (D-I)"
+        }
+      ],
+      "default": [
+        "nfl",
+        "nba",
+        "nhl",
+        "mlb"
+      ],
+      "help": "Scorebug fetches only the leagues your placements show."
+    },
+    {
+      "id": "college",
+      "label": "College games",
+      "type": "choice",
+      "options": [
+        {
+          "value": "ranked",
+          "label": "Games with a Top 25 team"
+        },
+        {
+          "value": "all",
+          "label": "Every game"
+        }
+      ],
+      "default": "ranked",
+      "help": "A college Saturday has 60 or more games; the ranked ones fit a ticker. Applies to college football and both college basketball leagues."
+    },
+    {
+      "id": "finals",
+      "label": "Show final scores",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "favNfl",
+      "label": "Favorite NFL teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Turn on the NFL above; its teams show up here once Scorebug has loaded them."
+    },
+    {
+      "id": "favNba",
+      "label": "Favorite NBA teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Turn on the NBA above; its teams show up here once Scorebug has loaded them."
+    },
+    {
+      "id": "favWnba",
+      "label": "Favorite WNBA teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Turn on the WNBA above; its teams show up here once Scorebug has loaded them."
+    },
+    {
+      "id": "favNhl",
+      "label": "Favorite NHL teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Turn on the NHL above; its teams show up here once Scorebug has loaded them."
+    },
+    {
+      "id": "favMlb",
+      "label": "Favorite MLB teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Turn on the MLB above; its teams show up here once Scorebug has loaded them."
+    },
+    {
+      "id": "favCfb",
+      "label": "Favorite college football teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Lists the teams playing today, ranked teams first. A favorite stays picked between games."
+    },
+    {
+      "id": "favCbb",
+      "label": "Favorite men’s college basketball teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Lists the teams playing today, ranked teams first. A favorite stays picked between games."
+    },
+    {
+      "id": "favWcbb",
+      "label": "Favorite women’s college basketball teams",
+      "type": "multi",
+      "dynamic": true,
+      "default": [],
+      "help": "Lists the teams playing today, ranked teams first. A favorite stays picked between games."
+    },
+    {
+      "id": "favoritesOnly",
+      "label": "Only my favorites’ games",
+      "type": "toggle",
+      "default": false,
+      "help": "Show just the games your favorite teams play. With no favorites picked, every game shows."
+    }
+  ],
+  "connector": {
+    "entry": "connector.js",
+    "hosts": [
+      "https://site.api.espn.com",
+      "https://a.espncdn.com",
+      "https://espnmedia-cdn.akamaized.net",
+      "https://game-thumbs.swvn.io"
+    ],
+    "commands": [
+      "watch",
+      "refresh",
+      "detail"
+    ],
+    "storage": 1048576
+  },
+  "images": [
+    "https://a.espncdn.com/i/teamlogos/*/*/*.png",
+    "https://a.espncdn.com/i/teamlogos/*/*/scoreboard/*.png",
+    "https://a.espncdn.com/i/headshots/*/players/full/*.png",
+    "https://a.espncdn.com/guid/*/logos/*.png",
+    "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg",
+    "https://game-thumbs.swvn.io/*/*/*/thumb.png"
+  ],
+  "media": [
+    "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+  ]
+}

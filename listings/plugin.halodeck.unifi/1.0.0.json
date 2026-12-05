@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.unifi",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "unifi-v1.0.0",
+    "asset": "unifi-1.0.0.zip"
+  },
+  "sha256": "5126746ef42f37ea490ea52fd5132eda4ac93b9511b8a3e57e4e8e495d1ffd88"
+}

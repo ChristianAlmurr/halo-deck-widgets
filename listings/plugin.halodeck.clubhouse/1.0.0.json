@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.clubhouse",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "clubhouse-v1.0.0",
+    "asset": "clubhouse-1.0.0.zip"
+  },
+  "sha256": "bae459220394929e6d869d040ce4b75fe14e29a1b8dc0f5e82c7994cf59f241d"
+}

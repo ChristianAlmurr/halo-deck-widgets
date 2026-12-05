@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.pavilion",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "pavilion-v1.0.0",
+    "asset": "pavilion-1.0.0.zip"
+  },
+  "sha256": "51af7b7d11a2329f9a1e43d5fe9006f268991f83b069cd4027e5461f1efd8db5"
+}

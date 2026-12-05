@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.seerr",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "seerr-v1.0.0",
+    "asset": "seerr-1.0.0.zip"
+  },
+  "sha256": "165b5b841824b8012e37622d556a9dc9682cf18192f4c9440f61cb7c58d413d8"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.walkout",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "walkout-v1.0.0",
+    "asset": "walkout-1.0.0.zip"
+  },
+  "sha256": "aad39cd88b059b3f593578abd1ca7603121014033a351013652ea61600cbac70"
+}

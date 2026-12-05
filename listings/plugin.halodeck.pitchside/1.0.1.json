@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.pitchside",
+  "version": "1.0.1",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "pitchside-v1.0.1",
+    "asset": "pitchside-1.0.1.zip"
+  },
+  "sha256": "a6925fee6bc3ce538ab2540b132b37e475fb0d66f8c76657680bcce984c7e4ed"
+}

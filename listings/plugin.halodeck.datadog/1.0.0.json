@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.datadog",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "datadog-v1.0.0",
+    "asset": "datadog-1.0.0.zip"
+  },
+  "sha256": "a13bb07e39a9178909b50d057203bb521f49e12c41920aadc4dd961993f782f4"
+}

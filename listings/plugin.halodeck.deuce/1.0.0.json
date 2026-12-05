@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.deuce",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "deuce-v1.0.0",
+    "asset": "deuce-1.0.0.zip"
+  },
+  "sha256": "a6547c8c97508d034900cfe9f1193adf33ef3f5e0c8cf9fefa00a8449911e822"
+}

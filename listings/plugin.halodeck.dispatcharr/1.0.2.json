@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.dispatcharr",
+  "version": "1.0.2",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "dispatcharr-v1.0.2",
+    "asset": "dispatcharr-1.0.2.zip"
+  },
+  "sha256": "4ff1c15f692d3eab40edb4fb100d85ed8b6921844da3115ba2b49fea2e1be073"
+}

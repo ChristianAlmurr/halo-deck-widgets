@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.github",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "github-v1.0.0",
+    "asset": "github-1.0.0.zip"
+  },
+  "sha256": "a922707e143d06ac1ca2edaa15ebeb5ddf0248de3c59c9e70c2ffb82e02e842e"
+}

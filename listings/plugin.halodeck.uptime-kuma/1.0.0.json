@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.uptime-kuma",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "uptime-kuma-v1.0.0",
+    "asset": "uptime-kuma-1.0.0.zip"
+  },
+  "sha256": "c38bcd4713c1a54e912e1a6b11915f4138e06b15489226e00d7b6897d3d7dbed"
+}

@@ -1,0 +1,2671 @@
+{
+  "schema": 1,
+  "sequence": 1,
+  "generated": 1796495431,
+  "expires": 1804271431,
+  "plugins": [
+    {
+      "id": "plugin.halodeck.adguard-home",
+      "publisher": "christianalmurr",
+      "title": "AdGuard Home",
+      "summary": "AdGuard Home's protection with timed pauses, its 24-hour queries and blocks, top domains and clients, upstreams and query log.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/adguard-home",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.adguard-home/1.0.0.svg",
+        "sha256": "32815352467bd91eb86dd54652b4a6e846f8fba9a2e2cab3e33cba51e117c5ab"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.adguard-home/1.0.0.zip",
+          "sha256": "385a9b391228ee0be39b0fe960481dd4bcb51e42390e42c91fdda25a59f6ec49",
+          "size": 86877,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "basic"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.caseta",
+      "publisher": "christianalmurr",
+      "title": "Lutron Caseta",
+      "summary": "Your Caseta home by room, drawn as its dimmers, switches and Pico remotes: press them like the real ones, plus scenes and fans.",
+      "category": "Home",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/caseta",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.caseta/1.0.0.svg",
+        "sha256": "1698491529f6a6a1c5aa2370f53c08c64794481858926595686d29ce508223b1"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.caseta/1.0.0.zip",
+          "sha256": "ee7510c442c0ce99adc96340c934c7c02869248a68e62da384731f1c4f6e2d11",
+          "size": 26794,
+          "minAppVersion": "0.22.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "lutron-leap"
+            },
+            {
+              "kind": "command",
+              "value": "press"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "scene"
+            },
+            {
+              "kind": "command",
+              "value": "setFan"
+            },
+            {
+              "kind": "command",
+              "value": "setLevel"
+            },
+            {
+              "kind": "command",
+              "value": "shade"
+            },
+            {
+              "kind": "command",
+              "value": "toggle"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.cloudflare",
+      "publisher": "christianalmurr",
+      "title": "Cloudflare",
+      "summary": "Your Cloudflare zones with requests, cache rate and threats, beside your Cloudflare Tunnels. A zone or tunnel in trouble comes first.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/cloudflare",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.cloudflare/1.0.0.svg",
+        "sha256": "4df7ef72e355f4023a57eece20a0d3b6bb6bf87e52bd4fa5429475751e42e297"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.cloudflare/1.0.0.zip",
+          "sha256": "500502b8f72d8b901e3962f50488fd3c536a936ac2e75f7e76a7aa68f74e1032",
+          "size": 72911,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://dash.cloudflare.com"
+            },
+            {
+              "kind": "link",
+              "value": "https://one.dash.cloudflare.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.clubhouse",
+      "publisher": "christianalmurr",
+      "title": "Clubhouse",
+      "summary": "Live golf leaderboards for the PGA Tour, LPGA, LIV and DP World Tour, with the cut line, tee times and players you follow.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/clubhouse",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.clubhouse/1.0.0.svg",
+        "sha256": "b7d8cadd038ea5aa3dc9c6e776a55aac923b7b4e411787a9765018af345a44a5"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.clubhouse/1.0.0.zip",
+          "sha256": "bae459220394929e6d869d040ce4b75fe14e29a1b8dc0f5e82c7994cf59f241d",
+          "size": 33002,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "card"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.crease",
+      "publisher": "christianalmurr",
+      "title": "Crease",
+      "summary": "Live lacrosse: the PLL, the NLL and NCAA men's and women's, with quarters, polls, standings and highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/crease",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.crease/1.0.0.svg",
+        "sha256": "775f878062133c5df9c5e1e56f032fe06ad534778aef2871b72779b6b5eb5b49"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.crease/1.0.0.zip",
+          "sha256": "b346c0ec37983c06a5783ea2fd66cc7dfd397141a4ecf466a7ec801662aa54fa",
+          "size": 41173,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/nll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/pll/500/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.crowdsec",
+      "publisher": "christianalmurr",
+      "title": "CrowdSec",
+      "summary": "Live attacks on your servers from CrowdSec: a glowing threat map, a Cold War board with a DEFCON level, and top attackers and bans.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/crowdsec",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.crowdsec/1.4.0.svg",
+        "sha256": "ffce729aab83abf484af5ac8e3580903c799c7c86d13fac80941d4b3b6d9ebb5"
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "path": "packages/plugin.halodeck.crowdsec/1.4.0.zip",
+          "sha256": "ca0b99b154a9591de4e115a682efc3bc667923697fd1ed8424bab8d100e09a5d",
+          "size": 343170,
+          "minAppVersion": "0.12.2",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"json\",\"fields\":{\"machine_id\":\"{user}\",\"password\":\"{key}\"},\"path\":\"v1/watchers/login\",\"session\":{\"format\":\"Bearer {token}\",\"header\":\"Authorization\",\"token\":\"/token\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "set-home"
+            },
+            {
+              "kind": "command",
+              "value": "unban"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "keyboard"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "speech"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.datadog",
+      "publisher": "christianalmurr",
+      "title": "Datadog",
+      "summary": "Your Datadog monitors at a glance: what's alerting and for how long, active incidents, SLO error budgets and a live metric.",
+      "category": "AI & development",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/datadog",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.datadog/1.0.0.svg",
+        "sha256": "bbc95672dc56f61ab2b8791bdbb7de2660c8353bc6302a699f1da43044b54477"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.datadog/1.0.0.zip",
+          "sha256": "a13bb07e39a9178909b50d057203bb521f49e12c41920aadc4dd961993f782f4",
+          "size": 116960,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://*.datadoghq.com"
+            },
+            {
+              "kind": "link",
+              "value": "https://*.datadoghq.eu"
+            },
+            {
+              "kind": "link",
+              "value": "https://*.ddog-gov.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.deuce",
+      "publisher": "christianalmurr",
+      "title": "Deuce",
+      "summary": "Live ATP and WTA tennis: an umpire's scoreboard, the order of play by court, results and the players you follow.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/deuce",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.deuce/1.0.0.svg",
+        "sha256": "789c4d7980a87ffaf3046a9c7789ac10befde03775a802798682fdd815bdbbd4"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.deuce/1.0.0.zip",
+          "sha256": "a6547c8c97508d034900cfe9f1193adf33ef3f5e0c8cf9fefa00a8449911e822",
+          "size": 33757,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.dispatcharr",
+      "publisher": "christianalmurr",
+      "title": "Dispatcharr",
+      "summary": "Live TV from your Dispatcharr: one channel or two side by side, the channel guide, who's watching what, and controls to manage streams.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/dispatcharr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.dispatcharr/1.0.2.svg",
+        "sha256": "9204aeb401fadcae974677dad189870a931f575c0f1d9410be23b04ee432ca92"
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.halodeck.dispatcharr/1.0.2.zip",
+          "sha256": "4ff1c15f692d3eab40edb4fb100d85ed8b6921844da3115ba2b49fea2e1be073",
+          "size": 88241,
+          "minAppVersion": "0.12.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "cancelRecording"
+            },
+            {
+              "kind": "command",
+              "value": "catalog"
+            },
+            {
+              "kind": "command",
+              "value": "details"
+            },
+            {
+              "kind": "command",
+              "value": "guide"
+            },
+            {
+              "kind": "command",
+              "value": "nextStream"
+            },
+            {
+              "kind": "command",
+              "value": "record"
+            },
+            {
+              "kind": "command",
+              "value": "refreshGuide"
+            },
+            {
+              "kind": "command",
+              "value": "refreshPlaylists"
+            },
+            {
+              "kind": "command",
+              "value": "remember"
+            },
+            {
+              "kind": "command",
+              "value": "stopChannel"
+            },
+            {
+              "kind": "command",
+              "value": "stopClient"
+            },
+            {
+              "kind": "command",
+              "value": "stopRecording"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://logos.json.schedulesdirect.org"
+            },
+            {
+              "kind": "image",
+              "value": "api/channels/logos/*/cache"
+            },
+            {
+              "kind": "image",
+              "value": "api/epg/programs/*/poster"
+            },
+            {
+              "kind": "image",
+              "value": "https://logos.json.schedulesdirect.org/stationLogos/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "tv proxy/ts/stream/{channel}?output_format={format}&skip_redirect=true (http)"
+            },
+            {
+              "kind": "stream",
+              "value": "tv-profile proxy/ts/stream/{channel}?output_format={format}&output_profile={profile}&skip_redirect=true (http)"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.download-clients",
+      "publisher": "christianalmurr",
+      "title": "Downloads",
+      "summary": "SABnzbd, NZBGet and qBittorrent queues in one place: speed, what's left, and pause or resume.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/download-clients",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.download-clients/1.2.1.svg",
+        "sha256": "ee67baed28e636013336f055e54ee6e81dfa3e2f81481b206c08252a686e280c"
+      },
+      "versions": [
+        {
+          "version": "1.2.1",
+          "path": "packages/plugin.halodeck.download-clients/1.2.1.zip",
+          "sha256": "e6a15fb1bae7c74bca12c9fbf1c3dc760274aa464271e1e9cb1efbc679d3e854",
+          "size": 51731,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "nzbget: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "qbittorrent: {\"login\":{\"body\":\"form\",\"fields\":{\"password\":\"{key}\",\"username\":\"{user}\"},\"path\":\"api/v2/auth/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "auth",
+              "value": "sabnzbd: {\"query\":\"apikey\"}"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connectionType",
+              "value": "nzbget"
+            },
+            {
+              "kind": "connectionType",
+              "value": "qbittorrent"
+            },
+            {
+              "kind": "connectionType",
+              "value": "sabnzbd"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.frigate",
+      "publisher": "christianalmurr",
+      "title": "Frigate",
+      "summary": "Live video from your Frigate cameras: one full size or several in a grid, with detections. Optionally on an old CRT security monitor.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/frigate",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.frigate/1.0.2.svg",
+        "sha256": "bde5a66127a0f11546066efd2fdf64ce19112b1c9104fecf2d6632b246c11a86"
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "path": "packages/plugin.halodeck.frigate/1.0.2.zip",
+          "sha256": "9ee391bc3bde1f7345acb27ea05712834999e2cf3ec5bf41bbf5954a42d2edcf",
+          "size": 37938,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "signin: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\",\"user\":\"{user}\"},\"path\":\"api/login\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "focus"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "signin"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/*/latest.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "stream"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "stream",
+              "value": "live live/mse/api/ws?src={stream}"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.gainline",
+      "publisher": "christianalmurr",
+      "title": "Gainline",
+      "summary": "Live rugby union and league: Six Nations, Premiership, URC, Top 14, Super Rugby, NRL and more, with sin-bins and tables.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/gainline",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.gainline/1.0.0.svg",
+        "sha256": "688129f9f10463289a8eee425280e3a0138bd8eea6dac374e47a3d539792c0c3"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.gainline/1.0.0.zip",
+          "sha256": "36596a81c7bd28305397c10f78c565a26a11ed745f96aff0fabfd67fd2198e02",
+          "size": 34388,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.github",
+      "publisher": "christianalmurr",
+      "title": "GitHub",
+      "summary": "Pull requests waiting on your review, your own with their checks, and GitHub Actions runs going or just failed. Tap to open.",
+      "category": "AI & development",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/github",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.github/1.0.0.svg",
+        "sha256": "a42ffa88082729f49965d4d02e7ad2766b0f40ff1a9befa9c4b2dbbecfc23a84"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.github/1.0.0.zip",
+          "sha256": "a922707e143d06ac1ca2edaa15ebeb5ddf0248de3c59c9e70c2ffb82e02e842e",
+          "size": 81310,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "enterprise"
+            },
+            {
+              "kind": "connectionType",
+              "value": "github"
+            },
+            {
+              "kind": "connections",
+              "value": "4"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "connection"
+            },
+            {
+              "kind": "link",
+              "value": "https://github.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.jira",
+      "publisher": "christianalmurr",
+      "title": "Jira",
+      "summary": "Your open Jira issues by status, with due dates and overdue flags, beside what you reported, watch, a sprint or your own JQL.",
+      "category": "Productivity",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/jira",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.jira/1.0.0.svg",
+        "sha256": "c418640d6750f3cca71b9194296420c102a8677216321acfb7e29ba5bafd0fd4"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.jira/1.0.0.zip",
+          "sha256": "0ca40f5620b96a61ffcc33889ee4019444ec1db6430fabb145e2d7f427c587c6",
+          "size": 72852,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "basic"
+            },
+            {
+              "kind": "command",
+              "value": "boards"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "connection"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.lights-out",
+      "publisher": "christianalmurr",
+      "title": "Lights Out",
+      "summary": "Formula 1 on the Edge: countdown to the next session, the weekend schedule, timing-tower results and both championships.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/lights-out",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.lights-out/1.0.0.svg",
+        "sha256": "2891d69e35fc6921a6ed52fd8e2f3e511b669d5f89043658676a0100dd2cd12c"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.lights-out/1.0.0.zip",
+          "sha256": "a48139f51028cc5ad5fd9a5955c1c5fe01865d06d0d87901d9a20e84554ca029",
+          "size": 92840,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://api.jolpi.ca"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/leagues/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.ollama",
+      "publisher": "christianalmurr",
+      "title": "Ollama",
+      "summary": "What each of your Ollama servers has loaded, its memory on GPU and CPU and when it unloads, beside the models installed there.",
+      "category": "AI & development",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/ollama",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.ollama/1.0.0.svg",
+        "sha256": "b16b986e0caa3ec261e0c0b5722501f09475a0bb08f671fdd30fb06cd28b40d7"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.ollama/1.0.0.zip",
+          "sha256": "54389ade1cf3aa18bac3838f0d9215d4119de0a1801af6976468bf0963455748",
+          "size": 41007,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "keep"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "stop"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.pavilion",
+      "publisher": "christianalmurr",
+      "title": "Pavilion",
+      "summary": "Live cricket on a pavilion scoreboard: Tests, ODIs, T20Is, the IPL, Big Bash, The Hundred and county cricket.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/pavilion",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.pavilion/1.0.0.svg",
+        "sha256": "f9b2bc344584811634c749cde054cdb61230a6a1498951a5be4aaed10d341718"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.pavilion/1.0.0.zip",
+          "sha256": "51af7b7d11a2329f9a1e43d5fe9006f268991f83b069cd4027e5461f1efd8db5",
+          "size": 29634,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/cricket/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.pihole",
+      "publisher": "christianalmurr",
+      "title": "Pi-hole",
+      "summary": "Whether your Pi-hole is blocking, its queries and blocks over 24 hours, top blocked domains and clients, and a pause button.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/pihole",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.pihole/1.0.0.svg",
+        "sha256": "21f5e94823a734855e2774e81028cdabe69ca1a69f6444a0d3a06bfb7bc14257"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.pihole/1.0.0.zip",
+          "sha256": "d537827be8b79c415bb6c03a41283c6de94b70c89b0ff1bebb064e0d2766b94d",
+          "size": 68088,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "open: none"
+            },
+            {
+              "kind": "auth",
+              "value": "password: {\"login\":{\"body\":\"json\",\"fields\":{\"password\":\"{key}\"},\"path\":\"api/auth\",\"session\":{\"header\":\"X-FTL-SID\",\"token\":\"/session/sid\"}}}"
+            },
+            {
+              "kind": "command",
+              "value": "pause"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "resume"
+            },
+            {
+              "kind": "connectionType",
+              "value": "open"
+            },
+            {
+              "kind": "connectionType",
+              "value": "password"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.pitchside",
+      "publisher": "christianalmurr",
+      "title": "Pitchside",
+      "summary": "Live football scores: Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, MLS and Europe, with tables and highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/pitchside",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.pitchside/1.0.1.svg",
+        "sha256": "a7839220d8934247eedf2445ab14ce8b238e66ed0c3b191f0db4343a7f21cecc"
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "path": "packages/plugin.halodeck.pitchside/1.0.1.zip",
+          "sha256": "a6925fee6bc3ce538ab2540b132b37e475fb0d66f8c76657680bcce984c7e4ed",
+          "size": 43403,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/leaguelogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/soccer/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.plex",
+      "publisher": "christianalmurr",
+      "title": "Plex",
+      "summary": "Who's watching on your Plex server, with direct play or transcode and why, beside what was recently added, with posters.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/plex",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.plex/1.0.0.svg",
+        "sha256": "9f77ce463a1640aa93a3fc84f7f99bd50c885f2bb6b1571bf63893cad3ae6308"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.plex/1.0.0.zip",
+          "sha256": "d8803be05de0e1511096b9c4bb77206d69d985ed24d3d9fc29f2d8a36f154f1a",
+          "size": 34013,
+          "minAppVersion": "0.28.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Plex-Token\"}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "library/metadata/*/art/*"
+            },
+            {
+              "kind": "image",
+              "value": "library/metadata/*/thumb/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.radarr",
+      "publisher": "christianalmurr",
+      "title": "Radarr",
+      "summary": "Your Radarr download queue with progress and time left, beside the movies coming out soon, with posters.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/radarr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.radarr/1.1.2.svg",
+        "sha256": "9173922a696f0a318f0b689a54da5f6023e570ecfdcbcc195abc8578f6d65824"
+      },
+      "versions": [
+        {
+          "version": "1.1.2",
+          "path": "packages/plugin.halodeck.radarr/1.1.2.zip",
+          "sha256": "8d7b29272ea5a59e752a982cf7a974af00c8a01c6b38e6998016425374582537",
+          "size": 40430,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "search"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.scorebug",
+      "publisher": "christianalmurr",
+      "title": "Scorebug",
+      "summary": "Live NFL, NBA, WNBA, NHL, MLB and college scores: a broadcast-style ticker, the closest games, and game detail with highlights.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/scorebug",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.scorebug/1.3.1.svg",
+        "sha256": "1fd4cee2ab489ae44f72b2e8d4b088580999e0a536eaaf896eb585999ac72bfd"
+      },
+      "versions": [
+        {
+          "version": "1.3.1",
+          "path": "packages/plugin.halodeck.scorebug/1.3.1.zip",
+          "sha256": "650135ca97312dc5d0cfd6e701c3858622f0ee653abbbc377318222cb14c1431",
+          "size": 112220,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://game-thumbs.swvn.io"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/guid/*/logos/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/*/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/*/*/scoreboard/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://game-thumbs.swvn.io/*/*/*/thumb.png"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.seerr",
+      "publisher": "christianalmurr",
+      "title": "Seerr",
+      "summary": "Media requests waiting in Seerr or Overseerr, with posters and Approve or Decline, beside recent requests and counts.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/seerr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.seerr/1.0.0.svg",
+        "sha256": "3b3f58380748478ed2edb14d0e81e4ee8a532d3849498e2c34c30434b80c8086"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.seerr/1.0.0.zip",
+          "sha256": "165b5b841824b8012e37622d556a9dc9682cf18192f4c9440f61cb7c58d413d8",
+          "size": 69134,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "overseerr: {\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "auth",
+              "value": "seerr: {\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "approve"
+            },
+            {
+              "kind": "command",
+              "value": "decline"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connectionType",
+              "value": "overseerr"
+            },
+            {
+              "kind": "connectionType",
+              "value": "seerr"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://image.tmdb.org"
+            },
+            {
+              "kind": "image",
+              "value": "https://image.tmdb.org/t/p/w300/*"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.sideout",
+      "publisher": "christianalmurr",
+      "title": "Sideout",
+      "summary": "NCAA volleyball: live set scores, the AVCA Top 25, the NCAA bracket and your teams, on a hardwood, sand or arena court.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/sideout",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.sideout/1.0.0.svg",
+        "sha256": "794433aeee043a9aa6255c8dcac5c2b6a0a2dadf91ac6ad25772a8e5ca846ac8"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.sideout/1.0.0.zip",
+          "sha256": "980ec2d3f79b159dbff8f0d3ffe695e7feeef50deaabb786f6d5aa3a7c138033",
+          "size": 37762,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://espnmedia-cdn.akamaized.net"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/ncaa/500/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.jpg"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/*/*/*/*.mp4"
+            },
+            {
+              "kind": "media",
+              "value": "https://espnmedia-cdn.akamaized.net/espn/media/*/wsc/*/*/*/*.mp4"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "media"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.siren",
+      "publisher": "christianalmurr",
+      "title": "Siren",
+      "summary": "Live AFL scores from a free public feed: scores as goals.behinds (total), the quarter and margin, each round's fixtures and the ladder.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/siren",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.siren/1.0.0.svg",
+        "sha256": "85d558bb8a45c8897bfeac048a01a01a928f02bdb6578d9f3d936ca28639de05"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.siren/1.0.0.zip",
+          "sha256": "0b9d78d1e74d8829f9b3daf5519a841960cef49041397ce1e2b96350f5a99fcb",
+          "size": 38275,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "detail"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500-dark/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/afl/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.snmp",
+      "publisher": "christianalmurr",
+      "title": "SNMP Monitor",
+      "summary": "Traffic, load, memory, storage and health from switches, servers, UPSes and printers over SNMP v2c or v3.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/snmp",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.snmp/1.0.0.svg",
+        "sha256": "5bdf4919a4a7f32741b060e8a32911ebea2f4baffb96b20f3cabc35125d8ff31"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.snmp/1.0.0.zip",
+          "sha256": "a5dff2935f5b1ac4564330d4e487fc7c53b8f90f70c39a1c65ad5bd70a783af6",
+          "size": 23158,
+          "minAppVersion": "0.20.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "snmp-community"
+            },
+            {
+              "kind": "auth",
+              "value": "v3: snmp-usm"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v2c"
+            },
+            {
+              "kind": "connectionType",
+              "value": "v3"
+            },
+            {
+              "kind": "connections",
+              "value": "8"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "snmp"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.2.1"
+            },
+            {
+              "kind": "snmp",
+              "value": "1.3.6.1.4.1"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.sonarr",
+      "publisher": "christianalmurr",
+      "title": "Sonarr",
+      "summary": "Your Sonarr download queue over each series' artwork, beside a shelf of the episodes coming up. Search for a missed episode from the Edge.",
+      "category": "Music & media",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/sonarr",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.sonarr/1.2.3.svg",
+        "sha256": "ff6cbcf5a3ce1904a9815dedfc4ad6aedd19747913b2fd492f8341ed8cb58dae"
+      },
+      "versions": [
+        {
+          "version": "1.2.3",
+          "path": "packages/plugin.halodeck.sonarr/1.2.3.zip",
+          "sha256": "589ad43fd07301cb226bdd38322000a6d704e9079d3dd39061a78629bd5f0b2b",
+          "size": 42199,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-Api-Key\"}"
+            },
+            {
+              "kind": "command",
+              "value": "search"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/fanart*.jpg"
+            },
+            {
+              "kind": "image",
+              "value": "api/v3/mediacover/*/poster*.jpg"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.speedtest-tracker",
+      "publisher": "christianalmurr",
+      "title": "Speedtest Tracker",
+      "summary": "Your internet speed from Speedtest Tracker: the latest download, upload and ping, and a chart of the last day or week.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/speedtest-tracker",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.speedtest-tracker/1.1.0.svg",
+        "sha256": "0c61f192f132830cc6c64dd6fe5318e1af7a6108d2e2fc654afd101f609f138f"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.halodeck.speedtest-tracker/1.1.0.zip",
+          "sha256": "ad5e99efec96d827f0340f6ad97bedf0958c4ebe70833bf50abc266adf64d285",
+          "size": 84712,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "run"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.synology",
+      "publisher": "christianalmurr",
+      "title": "Synology DSM",
+      "summary": "Your Synology NAS at a glance: how full each volume is, CPU, memory, network, drive health and temperatures, and DSM updates.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/synology",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.synology/1.0.0.svg",
+        "sha256": "e1aeca59eb07b5954d4660c2850eb49a60bc4a07a5f6d95d4547742f4c7cdec7"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.synology/1.0.0.zip",
+          "sha256": "951e135a6bbb5e2dd491addd73446a18db21b24506ffa29c53518f8a9b000066",
+          "size": 73023,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"login\":{\"body\":\"form\",\"fields\":{\"account\":\"{user}\",\"api\":\"SYNO.API.Auth\",\"format\":\"cookie\",\"method\":\"login\",\"passwd\":\"{key}\",\"session\":\"Halo Deck\",\"version\":\"6\"},\"path\":\"webapi/entry.cgi\",\"session\":\"cookie\"}}"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.tailscale",
+      "publisher": "christianalmurr",
+      "title": "Tailscale",
+      "summary": "Your tailnet's devices, online first, flagging keys about to expire, updates, exit nodes, routes and devices gone quiet.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/tailscale",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.tailscale/1.0.0.svg",
+        "sha256": "625aa33c1c831a6cf54a4701187df90e21ce3f4bfa9f6b7171bd3e8d572be271"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.tailscale/1.0.0.zip",
+          "sha256": "82146074ab70cb4936e5d4aa7330e04c9993d1aff7886874b2350a79cccd14e1",
+          "size": 66696,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.truenas",
+      "publisher": "christianalmurr",
+      "title": "TrueNAS",
+      "summary": "Your TrueNAS pools’ health, space and scrubs first, then alerts, CPU and memory, disk temperatures, apps and failed backup tasks.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/truenas",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.truenas/1.0.0.svg",
+        "sha256": "4b3ff5a24a320074981cc408f1964ac9afff583cdfb724dc4b86ba6d95999da7"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.truenas/1.0.0.zip",
+          "sha256": "475da59f1a98fa48c3ed013ffd2ab934c543d507e00ce0ae4801ef413125b72f",
+          "size": 80009,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.unifi",
+      "publisher": "christianalmurr",
+      "title": "UniFi Network",
+      "summary": "Your UniFi internet link and throughput, every gateway, switch and access point, and how many clients are on.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/unifi",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.unifi/1.0.0.svg",
+        "sha256": "1048569b34f6fcab5de493476c0c002c028e963aa917a9fbf7abd10a36bb1dd3"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.unifi/1.0.0.zip",
+          "sha256": "5126746ef42f37ea490ea52fd5132eda4ac93b9511b8a3e57e4e8e495d1ffd88",
+          "size": 35887,
+          "minAppVersion": "0.11.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "{\"header\":\"X-API-KEY\"}"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.uptime-kuma",
+      "publisher": "christianalmurr",
+      "title": "Uptime Kuma",
+      "summary": "Your Uptime Kuma monitors at a glance: what's down first, then pending and up, with response times and certificate days left.",
+      "category": "Servers & storage",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/uptime-kuma",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.uptime-kuma/1.0.0.svg",
+        "sha256": "0df274f62cdd28338f569fcc4e7a8963a0d061136b9e1dfef742ab4e10dde03c"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.uptime-kuma/1.0.0.zip",
+          "sha256": "c38bcd4713c1a54e912e1a6b11915f4138e06b15489226e00d7b6897d3d7dbed",
+          "size": 30287,
+          "minAppVersion": "0.10.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "metrics: basic"
+            },
+            {
+              "kind": "auth",
+              "value": "none"
+            },
+            {
+              "kind": "auth",
+              "value": "status: none"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connectionType",
+              "value": "metrics"
+            },
+            {
+              "kind": "connectionType",
+              "value": "status"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.vercel",
+      "publisher": "christianalmurr",
+      "title": "Vercel",
+      "summary": "Your Vercel deployments as they build, with failures flagged, beside each project's production state. Tap one to open it.",
+      "category": "AI & development",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/vercel",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.vercel/1.0.0.svg",
+        "sha256": "8aef398db05abcc6907c8343bbf704864b4fad7c7938be544c6e32614c5c226f"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.vercel/1.0.0.zip",
+          "sha256": "e9203d79174a8e117e03f833691dbdf8497bccb68477ca6b6801a4d68d7d804f",
+          "size": 92963,
+          "minAppVersion": "0.20.1",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "auth",
+              "value": "bearer"
+            },
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "connections",
+              "value": "1"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "link",
+              "value": "https://*.vercel.app"
+            },
+            {
+              "kind": "link",
+              "value": "https://vercel.com"
+            },
+            {
+              "kind": "permission",
+              "value": "links"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.victory-lane",
+      "publisher": "christianalmurr",
+      "title": "Victory Lane",
+      "summary": "IndyCar and NASCAR from a free public sports feed: countdown to green, the running order in big car numbers, results and points.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/victory-lane",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.victory-lane/1.0.0.svg",
+        "sha256": "2d06708523e8b71459604e26c7a679c1abfdff96b61caf203541335d925c5ef6"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.victory-lane/1.0.0.zip",
+          "sha256": "d9a92277920a2bd67897388565a61e797ed8cb2bd28c0174636cacfb5f71279c",
+          "size": 28353,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://sports.core.api.espn.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "settings.choices"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.walkout",
+      "publisher": "christianalmurr",
+      "title": "Walkout",
+      "summary": "Fight night: UFC and PFL cards with a countdown, live rounds, results by method and the tale of the tape.",
+      "category": "Sports",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/walkout",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.walkout/1.0.0.svg",
+        "sha256": "9009c3d44e16249a4beaacead5f5195297de8ad49f3316ad3e9d6ea74eb2fc15"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "packages/plugin.halodeck.walkout/1.0.0.zip",
+          "sha256": "aad39cd88b059b3f593578abd1ca7603121014033a351013652ea61600cbac70",
+          "size": 27541,
+          "minAppVersion": "0.13.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "refresh"
+            },
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://a.espncdn.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://site.api.espn.com"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/headshots/mma/players/full/*.png"
+            },
+            {
+              "kind": "image",
+              "value": "https://a.espncdn.com/i/teamlogos/countries/500/*.png"
+            },
+            {
+              "kind": "permission",
+              "value": "images"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    },
+    {
+      "id": "plugin.halodeck.weather-example",
+      "publisher": "christianalmurr",
+      "title": "Weather (example)",
+      "summary": "Current conditions and the next 24 hours from Open-Meteo, for a place you choose. Halo Deck's reference plugin.",
+      "category": "Productivity",
+      "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/weather-example",
+      "license": "MIT",
+      "icon": {
+        "path": "icons/plugin.halodeck.weather-example/1.1.0.svg",
+        "sha256": "e79220ab0c489208620ee056289cf7129201adeaec92028b2a77be5b33a3b3a0"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "path": "packages/plugin.halodeck.weather-example/1.1.0.zip",
+          "sha256": "ed253c6eed079b5d23ebb8799e6a0455bd7f6a74e76030dcd98fc3f30e9e5ad6",
+          "size": 12955,
+          "minAppVersion": "0.9.0",
+          "tier": "connector",
+          "grants": [
+            {
+              "kind": "command",
+              "value": "watch"
+            },
+            {
+              "kind": "connector",
+              "value": ""
+            },
+            {
+              "kind": "host",
+              "value": "https://api.open-meteo.com"
+            },
+            {
+              "kind": "host",
+              "value": "https://geocoding-api.open-meteo.com"
+            },
+            {
+              "kind": "permission",
+              "value": "settings"
+            },
+            {
+              "kind": "permission",
+              "value": "ui"
+            }
+          ],
+          "published": 1796495431
+        }
+      ]
+    }
+  ],
+  "revoked": []
+}

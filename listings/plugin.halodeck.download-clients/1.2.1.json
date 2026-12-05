@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.download-clients",
+  "version": "1.2.1",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "download-clients-v1.2.1",
+    "asset": "download-clients-1.2.1.zip"
+  },
+  "sha256": "e6a15fb1bae7c74bca12c9fbf1c3dc760274aa464271e1e9cb1efbc679d3e854"
+}

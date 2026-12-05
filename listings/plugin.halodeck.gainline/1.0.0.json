@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.gainline",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "gainline-v1.0.0",
+    "asset": "gainline-1.0.0.zip"
+  },
+  "sha256": "36596a81c7bd28305397c10f78c565a26a11ed745f96aff0fabfd67fd2198e02"
+}

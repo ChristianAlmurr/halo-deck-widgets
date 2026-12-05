@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.ollama",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "ollama-v1.0.0",
+    "asset": "ollama-1.0.0.zip"
+  },
+  "sha256": "54389ade1cf3aa18bac3838f0d9215d4119de0a1801af6976468bf0963455748"
+}

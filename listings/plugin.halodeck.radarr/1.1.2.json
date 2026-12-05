@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.radarr",
+  "version": "1.1.2",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "radarr-v1.1.2",
+    "asset": "radarr-1.1.2.zip"
+  },
+  "sha256": "8d7b29272ea5a59e752a982cf7a974af00c8a01c6b38e6998016425374582537"
+}

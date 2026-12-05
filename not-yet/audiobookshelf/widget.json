@@ -1,0 +1,168 @@
+{
+  "apiVersion": 2,
+  "id": "plugin.halodeck.audiobookshelf",
+  "title": "ChapterCue",
+  "description": "An audiobook player for Audiobookshelf: your library, series and authors, and chapters, bookmarks, speed and sleep, played on this Mac.",
+  "version": "2.0.0",
+  "category": "Music & media",
+  "icon": "icon.svg",
+  "license": "MIT",
+  "homepage": "https://github.com/ChristianAlmurr/halo-deck-widgets/tree/main/plugins/audiobookshelf",
+  "minAppVersion": "0.31.1",
+  "view": {
+    "entry": "view/index.html",
+    "viewport": "native",
+    "theme": true
+  },
+  "sources": {
+    "min": 1,
+    "max": 1,
+    "auth": "bearer",
+    "test": [
+      "api/libraries"
+    ],
+    "setup": {
+      "intro": "Plays your Audiobookshelf books and podcasts on this Mac, streamed as they play, and shows who's listening, with the chapter and time left, beside your Continue Listening, the newest books and podcast episodes, and your libraries' totals.",
+      "steps": [
+        "Copy the address you open Audiobookshelf at, with its port, such as http://tower.local:13378/. If it sits behind a path, such as /audiobookshelf, include the path.",
+        "Sign in to Audiobookshelf as an admin and open Settings → API Keys, then choose Add API Key.",
+        "Give it a name, leave it without an expiry, and under Act on behalf of user choose an admin to see everyone who's listening, or your own user to see only your listening.",
+        "Create it and copy the key. Audiobookshelf shows it only once."
+      ],
+      "link": {
+        "label": "Audiobookshelf’s API guide",
+        "url": "https://api.audiobookshelf.org/"
+      },
+      "address": {
+        "label": "Audiobookshelf URL",
+        "placeholder": "http://tower.local:13378/"
+      },
+      "credential": {
+        "label": "API key",
+        "hint": "From Settings → API Keys. Servers before 2.26 use the API token under Settings → Users."
+      }
+    }
+  },
+  "permissions": [
+    "audio",
+    "images",
+    "keyboard",
+    "settings",
+    "settings.choices",
+    "ui"
+  ],
+  "images": [
+    "api/items/*/cover",
+    "api/authors/*/image"
+  ],
+  "settings": [
+    {
+      "id": "look",
+      "label": "Look",
+      "type": "choice",
+      "options": [
+        {
+          "value": "player",
+          "label": "Now Playing"
+        },
+        {
+          "value": "library",
+          "label": "Library"
+        }
+      ],
+      "default": "player",
+      "help": "The screen ChapterCue opens on when wide. Narrower, the look: Now Playing in the cover's colour, or Library with a mini player."
+    },
+    {
+      "id": "appearance",
+      "label": "Appearance",
+      "type": "choice",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automatic"
+        },
+        {
+          "value": "light",
+          "label": "Light"
+        },
+        {
+          "value": "dark",
+          "label": "Dark"
+        },
+        {
+          "value": "black",
+          "label": "Black"
+        }
+      ],
+      "default": "auto",
+      "help": "Audiobookshelf’s light, dark or black theme. Automatic follows Halo Deck’s theme."
+    },
+    {
+      "id": "libraries",
+      "label": "Libraries",
+      "type": "multi",
+      "dynamic": true,
+      "default": [
+        "*"
+      ],
+      "help": "Which libraries the shelves and totals cover. All of them unless you choose."
+    },
+    {
+      "id": "rewind",
+      "label": "Rewind a little on resume",
+      "type": "toggle",
+      "default": true,
+      "help": "After time away, start a little back: 10 seconds after 5 minutes away, 20 after an hour, 30 after a day. Never past the chapter's start."
+    },
+    {
+      "id": "goal",
+      "label": "Daily listening goal",
+      "type": "choice",
+      "options": [
+        {"value": "0", "label": "Off"},
+        {"value": "15", "label": "15 minutes"},
+        {"value": "30", "label": "30 minutes"},
+        {"value": "45", "label": "45 minutes"},
+        {"value": "60", "label": "1 hour"},
+        {"value": "90", "label": "1.5 hours"},
+        {"value": "120", "label": "2 hours"}
+      ],
+      "default": "30",
+      "help": "A line across This week, and whether today reached it."
+    },
+    {
+      "id": "users",
+      "label": "Show who's listening",
+      "type": "toggle",
+      "default": true,
+      "help": "Turn off to keep Audiobookshelf user names off a shared screen. The device's name still shows."
+    }
+  ],
+  "connector": {
+    "entry": "connector.js",
+    "commands": [
+      "refresh",
+      "prepare",
+      "bookmark",
+      "finish",
+      "browse",
+      "related",
+      "nextInSeries",
+      "bookmarks",
+      "editBookmark",
+      "history",
+      "restore",
+      "stream",
+      "books",
+      "series",
+      "authors",
+      "transcript"
+    ],
+    "storage": 262144
+  },
+  "media": [
+    "api/items/*/file/*",
+    "hls/*/*"
+  ]
+}

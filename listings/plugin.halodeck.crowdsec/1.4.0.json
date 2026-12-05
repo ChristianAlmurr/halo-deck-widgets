@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.crowdsec",
+  "version": "1.4.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "crowdsec-v1.4.0",
+    "asset": "crowdsec-1.4.0.zip"
+  },
+  "sha256": "ca0b99b154a9591de4e115a682efc3bc667923697fd1ed8424bab8d100e09a5d"
+}

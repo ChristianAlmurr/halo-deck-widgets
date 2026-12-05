@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.vercel",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "vercel-v1.0.0",
+    "asset": "vercel-1.0.0.zip"
+  },
+  "sha256": "e9203d79174a8e117e03f833691dbdf8497bccb68477ca6b6801a4d68d7d804f"
+}

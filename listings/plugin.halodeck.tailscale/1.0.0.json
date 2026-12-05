@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.tailscale",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "tailscale-v1.0.0",
+    "asset": "tailscale-1.0.0.zip"
+  },
+  "sha256": "82146074ab70cb4936e5d4aa7330e04c9993d1aff7886874b2350a79cccd14e1"
+}

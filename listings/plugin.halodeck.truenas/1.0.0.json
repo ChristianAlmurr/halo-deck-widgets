@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.truenas",
+  "version": "1.0.0",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "truenas-v1.0.0",
+    "asset": "truenas-1.0.0.zip"
+  },
+  "sha256": "475da59f1a98fa48c3ed013ffd2ab934c543d507e00ce0ae4801ef413125b72f"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin.halodeck.sonarr",
+  "version": "1.2.3",
+  "publisher": "christianalmurr",
+  "source": {
+    "repo": "ChristianAlmurr/halo-deck-widgets",
+    "tag": "sonarr-v1.2.3",
+    "asset": "sonarr-1.2.3.zip"
+  },
+  "sha256": "589ad43fd07301cb226bdd38322000a6d704e9079d3dd39061a78629bd5f0b2b"
+}
