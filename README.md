@@ -1,6 +1,18 @@
 # Halo Deck widgets
 
-The widget catalog of [Halo Deck](https://github.com/ChristianAlmurr/halo-deck), the touch dashboard for the CORSAIR XENEON EDGE on Mac. Halo Deck's **Settings → Widgets → Marketplace** reads it from
+The download and the widget catalog of [Halo Deck](https://www.halodeck.xyz), the touch dashboard for the CORSAIR XENEON EDGE on Mac.
+
+## Download
+
+**[Download the latest Halo Deck](https://github.com/ChristianAlmurr/halo-deck-widgets/releases/latest)**. Open the DMG, drag Halo Deck to Applications and follow the setup. It needs a Mac with Apple silicon and is tested on macOS 27.
+
+The app doesn't update itself. To hear about new versions, press **Watch → Custom → Releases** above, then install the new one over the old one. Something wrong? [Open an issue](https://github.com/ChristianAlmurr/halo-deck-widgets/issues) with your macOS version and how the Edge is connected.
+
+This repository holds the widgets' source. The app's own source isn't public.
+
+## The catalog
+
+Halo Deck's **Settings → Widgets → Marketplace** reads it from
 
 ```
 https://christianalmurr.github.io/halo-deck-widgets/v1/
